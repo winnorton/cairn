@@ -10,14 +10,13 @@
   "note": 280,
   "peer-review": 490,
   "plan": 270,
-  "program": 1551,
-  "prompt-evolve": 1125,
+  "program": 1545,
+  "prompt-evolve": 1098,
   "prune": 614,
   "reflect": 425,
   "reframe": 445,
   "round-review": 1062,
   "session-distill": 2585,
   "spec": 982,
-  "swarm": 1248,
-  "tour": 471
+  "tour": 470
 }

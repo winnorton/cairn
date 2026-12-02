@@ -227,7 +227,7 @@ Skills are then invocable as `/name` (e.g. `/spec`, `/peer-review`, `/note`).
 pi install npm:@winnorton/cairn-pi
 ```
 
-This installs exactly six skills — `spec`, `program`, `round-review`, `swarm`,
+This installs exactly five skills — `spec`, `program`, `round-review`,
 `peer-review`, and `note` — as a Pi package (invoked as
 `/skill:spec` etc.; add `-l` for a project-local install recorded in
 `.pi/settings.json`). The other cairn skills are not in the Pi package; they are
@@ -256,7 +256,7 @@ directory: `agy plugin install <clone>/packages/cairn-agy`. (agy 1.0.x took
 `github:winnorton/cairn//packages/cairn-agy@main`; agy 1.4.6 rejects that form with
 "install target must be a directory".)
 
-This stages all 21 cairn skills into agy's `/skill:` namespace (verified on agy 1.4.6:
+This stages all 20 cairn skills into agy's `/skill:` namespace (verified on agy 1.4.6:
 install from `main`, install from a pinned tag, and an uninstall → cold install
 round-trip). State lands in
 `<project>/.cairn/`; add the `@./.cairn/CLAUDE.md` import line to your `AGENTS.md`
@@ -971,16 +971,16 @@ ls "$HOME/.pi/agent/skills/"  # <!-- migration-ref -->
 Get-ChildItem "$env:USERPROFILE\.pi\agent\skills\" | Select-Object Name  # <!-- migration-ref -->
 ```
 
-For each skill directory that duplicates a skill now in `@winnorton/cairn-pi` (the six
-package-bundled skills: `spec`, `program`, `round-review`, `swarm`, `peer-review`,
+For each skill directory that duplicates a skill now in `@winnorton/cairn-pi` (the five
+package-bundled skills: `spec`, `program`, `round-review`, `peer-review`,
 `note`), confirm the package copy is present and loadable, then remove the curl copy:
 
 ```bash
-# POSIX — for each of the six packaged skills.
+# POSIX — for each of the five packaged skills.
 # GUARD: verify the package replacement is actually installed BEFORE deleting —
 # if it isn't, these curl-era copies are the user's only working skills.
 if pi list 2>/dev/null | grep -q "cairn-pi"; then
-  for skill in spec program round-review swarm peer-review note; do
+  for skill in spec program round-review peer-review note; do
     skill_path="$HOME/.pi/agent/skills/$skill"  # <!-- migration-ref -->
     if [ -d "$skill_path" ]; then
       echo "Removing adopt-era copy: $skill_path"
@@ -995,7 +995,7 @@ fi
 ```powershell
 # PowerShell — same guard: package must be installed before removal
 if (pi list 2>$null | Select-String -Quiet "cairn-pi") {
-  foreach ($skill in @("spec", "program", "round-review", "swarm", "peer-review", "note")) {
+  foreach ($skill in @("spec", "program", "round-review", "peer-review", "note")) {
     $p = "$env:USERPROFILE\.pi\agent\skills\$skill"  # <!-- migration-ref -->
     if (Test-Path $p) { Remove-Item -Recurse -Force $p; "Removed: $p" } else { "Not found (OK): $p" }
   }

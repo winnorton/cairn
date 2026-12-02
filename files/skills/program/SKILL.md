@@ -4,8 +4,8 @@ description: Author a program of specs — one master plus parallel workstream s
   docs/specs/. Use for fixed-contract multi-workstream work with shared contracts or
   cross-cutting concerns, or promote an oversized spec with /program --from <spec>.
   Stubs elaborate via /spec --from <stub>; executor rounds verify via /round-review. Do
-  not use for repeating partition waves (/swarm), single-executor work (/spec),
-  single-file loops (/prompt-evolve), simple changes, or intent capture (/note).
+  not use for single-executor work (/spec), single-file loops (/prompt-evolve), simple
+  changes, or intent capture (/note).
 ---
 
 # Program
@@ -233,7 +233,7 @@ Confirm in at most 200 words:
 ## Companion skills
 
 `/spec` elaborates stubs. `/peer-review` supplies Gate B. `/round-review` verifies
-executor rounds and drafts follow-up rounds. `/swarm` handles open-ended repeating wave
-fan-out. `/convergence` reviews a closing program's subject for what it should have reused
+executor rounds and drafts follow-up rounds. `/convergence` reviews a closing program's
+subject for what it should have reused
 or shared. `/note` captures unrelated follow-up work. `/plan` handles conversational
 alignment before program authoring.

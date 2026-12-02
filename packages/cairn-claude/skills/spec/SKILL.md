@@ -4,8 +4,8 @@ description: Create or revise an execution or contract spec in docs/specs/ for
   multi-step changes, executor or subagent handoffs, and permanent system contracts. Use
   /spec --from <note> to promote intent or /spec --from <program-stub> to elaborate a
   workstream stub in place. Do not use for parallel multi-workstream plans (/program),
-  single-file multi-pass loops (/prompt-evolve), repeating wave fan-out (/swarm),
-  lightweight notes (/note), conversational alignment (/plan), simple edits, or Q&A.
+  single-file multi-pass loops (/prompt-evolve), lightweight notes (/note),
+  conversational alignment (/plan), simple edits, or Q&A.
 ---
 
 # Spec

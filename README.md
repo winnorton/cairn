@@ -73,8 +73,8 @@ pi package:
 pi install npm:@winnorton/cairn-pi
 ```
 
-Six skills land as `/skill:spec`, `/skill:program`, `/skill:round-review`,
-`/skill:swarm`, `/skill:peer-review`, and `/skill:note`. The adopt flow
+Five skills land as `/skill:spec`, `/skill:program`, `/skill:round-review`,
+`/skill:peer-review`, and `/skill:note`. The adopt flow
 above still covers the full catalog; the package is the one-command path for
 Pi's authoring/executor loop. Source: [`packages/cairn-pi/`](./packages/cairn-pi/).
 
@@ -85,7 +85,7 @@ Pi's authoring/executor loop. Source: [`packages/cairn-pi/`](./packages/cairn-pi
 | `<project>/.cairn/memory/` | Typed memory tree: `user/`, `feedback/`, `project/`, `reference/` — each with its own citation rules and hygiene |
 | `<project>/.cairn/CLAUDE.md` | Cairn-shaped context sections — imported into your project's `CLAUDE.md` or `AGENTS.md` via one user-written import line |
 | `<project>/.cairn/LAWS.md` | Meta-laws + seed laws — your non-negotiables |
-| Skills via package | Five categories: **maintenance** (`tour`, `reflect`, `plan`, `prune`, `audit`, `feedback`), **collaboration** (`reframe`, `bridge`, `advocate`), **cross-perspective** (`peer-review`, `session-distill`, `convergence`), **artifact** (`note`, `spec`, `program`, `round-review`, `prompt-evolve`, `lra-lite`, `swarm`), and **execution** (`autoresearch`, `autoresearch-finalize`) — installed via the `cairn` Claude Code plugin, `@winnorton/cairn-pi` (Pi), or the native `cairn-agy` plugin (agy). See [skills taxonomy](#skills-taxonomy). |
+| Skills via package | Five categories: **maintenance** (`tour`, `reflect`, `plan`, `prune`, `audit`, `feedback`), **collaboration** (`reframe`, `bridge`, `advocate`), **cross-perspective** (`peer-review`, `session-distill`, `convergence`), **artifact** (`note`, `spec`, `program`, `round-review`, `prompt-evolve`, `lra-lite`), and **execution** (`autoresearch`, `autoresearch-finalize`) — installed via the `cairn` Claude Code plugin, `@winnorton/cairn-pi` (Pi), or the native `cairn-agy` plugin (agy). See [skills taxonomy](#skills-taxonomy). |
 
 All files install in `create-if-absent` mode — cairn will never overwrite what you've
 customized. Re-adopting later will show diffs and let you choose per-file.
@@ -263,10 +263,6 @@ Cairn's skills fall into five categories with different origins.
   (researcher + librarian) synced verbatim from the lra lab into
   `.cairn/context/lra/`. Not in the Pi package (outside its authoring-loop
   curation).
-- `swarm` — a living coordination surface for multi-workstream work that repeats
-  over partitions with an open-ended lifecycle: fan out parallel stubs per wave,
-  review the results, self-improve the master, fan out the next wave. Held or
-  retired only with user approval.
 
 **Execution skills — run a measured loop against the codebase:**
 

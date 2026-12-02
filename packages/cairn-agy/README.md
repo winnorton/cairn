@@ -34,14 +34,14 @@ agy plugin install /path/to/cairn/packages/cairn-agy
 
 ## What you get
 
-All 21 cairn skills, invocable as `/skill-name` in Antigravity:
+All 20 cairn skills, invocable as `/skill-name` in Antigravity:
 
 | Category | Skills |
 |---|---|
 | Maintenance | `/tour`, `/reflect`, `/plan`, `/prune`, `/audit`, `/feedback` |
 | Collaboration | `/reframe`, `/bridge`, `/advocate` |
 | Cross-perspective | `/peer-review`, `/session-distill`, `/convergence` |
-| Artifact | `/note`, `/spec`, `/program`, `/round-review`, `/prompt-evolve`, `/lra-lite`, `/swarm` |
+| Artifact | `/note`, `/spec`, `/program`, `/round-review`, `/prompt-evolve`, `/lra-lite` |
 | Execution | `/autoresearch`, `/autoresearch-finalize` |
 
 Markdown skills, with one exception: the `autoresearch` pack bundles a zero-dependency

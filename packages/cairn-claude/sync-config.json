@@ -19,7 +19,6 @@
     "round-review",
     "session-distill",
     "spec",
-    "swarm",
     "tour"
   ],
   "versionFile": ".claude-plugin/plugin.json"

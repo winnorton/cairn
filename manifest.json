@@ -337,18 +337,6 @@
       "description": "Convergence verb: review a finished multi-spec effort on one subject (a gamemode, app, service or package built on shared layers) for what it should have reused or shared. Measure first (the project's inventory and metric commands), settle every open item earlier runs left for this subject (adopted, declined, retired or carried), then run three cold lenses in parallel — primitives (is each new shared export generic and reused, or shaped by one subject), local concepts (ADOPT an existing primitive, ELEVATE with a named second consumer, or ISOLATE), and process (recurring defect classes and which a script could catch). The orchestrator verifies every headline claim, writes a report whose open-items table the next run must settle, records items in the project's registers, and asks before planning fixes as a /program. Project binding lives in <project>/.cairn/convergence.md (template in references/profile-template.md), which can make the run required before a /program archives. Ships markdown references only. Promoted after three observed convergence passes in cwar-engine."
     },
     {
-      "src": "files/skills/swarm/SKILL.md",
-      "delivery": {
-        "method": "package",
-        "claude-code": "cairn (Claude Code plugin)",
-        "pi": "@winnorton/cairn-pi (npm)",
-        "agy": "cairn-agy (agy plugin install https://github.com/winnorton/cairn/tree/main/packages/cairn-agy)"
-      },
-      "role": "scaffolding",
-      "tier": "structure",
-      "description": "Swarm verb: a living coordination surface for multi-workstream work that repeats over partitions and never finishes. Fan-out parallel stubs per wave, review results, self-improve the master, fan out the next wave. Use when work spans parallel workstreams AND iterates over partitions."
-    },
-    {
       "src": "files/skills/autoresearch/SKILL.md",
       "bundles": [
         "files/skills/autoresearch/README.md",

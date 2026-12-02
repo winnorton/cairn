@@ -27,6 +27,8 @@ const DENYLIST = new Set([
   'upgrade', 'release-notes', 'todos',
   // common cross-harness verbs claimed by more than one vendor
   'run', 'verify', 'schedule', 'loop',
+  // Antigravity built-ins
+  'swarm',
 ]);
 
 // Shipped cairn skills that already collide — pending a deliberate rename or

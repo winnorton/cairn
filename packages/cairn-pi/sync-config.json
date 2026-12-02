@@ -1,4 +1,4 @@
 {
-  "skills": ["note", "peer-review", "program", "round-review", "spec", "swarm"],
+  "skills": ["note", "peer-review", "program", "round-review", "spec"],
   "versionFile": "package.json"
 }
