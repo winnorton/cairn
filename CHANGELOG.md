@@ -6,6 +6,12 @@ is in [`VERSION`](VERSION).
 
 <!-- release-entries -->
 
+## v0.17.1 — 2026-12-02
+
+Remove the swarm skill (unused; collides with Antigravity's built-in /swarm).
+
+- refactor(skills): remove swarm skill (collides with Antigravity built-in)
+
 ## v0.17.0 — 2026-11-24
 
 New /convergence skill: a required-where-profiled closeout review of what a program should have reused or shared; /program and /round-review archive gates now honour it.
